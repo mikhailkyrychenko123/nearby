@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ff4191">
+  <title>BuyGet Nearby</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon-192.png?v=3">
+  <link rel="apple-touch-icon" href="./icon-192.png?v=3">
+  <link rel="stylesheet" href="./style.css?v=64">
+  <script defer src="./app.js?v=63"></script>
+</head>
+<body>
+<main>
+  <header class="top"><a class="brand" href="./" aria-label="BuyGet Nearby"><img src="./icon-192.png?v=3" alt=""><span class="brand-wordmark" aria-hidden="true"><span>BuyGet</span><span>Nearby</span></span></a><button id="install" hidden>Install app</button>
+  <div id="quick-lists" class="quick-lists" hidden>
+    <button id="open-wishes" type="button" aria-label="Wish list" title="Wish list"><img id="wish-icon" src="data:image/webp;base64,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" alt=""></button>
+    <button data-open-vibkins type="button" aria-label="Vibkins" title="Vibkins"><img src="data:image/webp;base64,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" alt=""></button>
+  </div>
+  </header>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <section id="auth">
+    <div class="hero"><h1>What brings you closer?</h1><p>Shared plans, oddly familiar dreams and little surprises.</p></div>
+    <form id="register" class="card">
+      <h2>Create your profile</h2>
+      <label>First name<input name="name" minlength="2" maxlength="40" required></label>
+      <fieldset><legend>I am a</legend><label><input type="radio" name="choice" value="Man" required> Man</label><label><input type="radio" name="choice" value="Woman"> Woman</label></fieldset>
+      <label class="check"><input type="checkbox" name="adult" required> I confirm that I am at least 18 years old</label>
+      <label class="check"><input type="checkbox" name="terms" required> I agree to the <a href="./terms.html" target="_blank" rel="noopener">Terms of Use</a> (version 2026-12-06.1)</label>
+      <label id="invite-field" hidden>Trial invite code<input name="invite" type="password" maxlength="64"></label>
+      <button>Create my sign-in code</button>
+    </form>
+    <details class="card"><summary>I already have a sign-in code</summary>
+      <form id="login"><label>Sign-in code<input name="code" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" maxlength="75" required></label><button>Sign in</button></form>
+      <details><summary>I have two older codes</summary>
+        <form id="legacy-login"><label>Member code<input name="member" autocomplete="username" required></label>
+        <label>Access code<input name="code" type="password" autocomplete="current-password" required></label><button>Sign in and get one code</button></form>
+      </details>
+    </details>
+  </section>
+  <section id="member" hidden>
+    <nav aria-label="Nearby sections"><button data-panel="discover">Discover</button><button data-panel="gifts">Gifts</button><button data-panel="dreams">Dreams</button><button data-panel="profile">Profile</button></nav>
+    <section id="discover" class="panel">
+      <div class="hero"><h1>What sounds good today?</h1><p>Pick a plan and see who feels the same.</p></div>
+      <div class="discovery-choices">
+        <button type="button" class="discovery-dream" data-jump-panel="dreams"><strong>Dream alike?</strong><span>Find shared themes</span></button>
+        <button type="button" class="discovery-gift" data-jump-panel="gifts"><strong>A gift. A little reveal.</strong><span>Find people open to gifts</span></button>
+      </div>
+      <form id="browse" class="card">
+        <label>Pick an occasion<select name="occasion" id="occasion"></select></label>
+        <label>Your idea<input name="q" maxlength="120" placeholder="Flowers, coffee, a cozy night…"></label>
+        <label id="gift-category-field" hidden>Gift card category<select name="category" id="gift-category"><option>All</option><option>Food &amp; drink</option><option>Entertainment</option><option>Gaming</option><option>Beauty &amp; wellness</option><option>Travel</option><option>Shopping</option><option>More gift cards</option></select></label>
+        <div class="line catalog-market"><label>Budget<input name="budget" type="number" value="30" min="1" max="10000" required></label>
+        <label>Country<select name="country" id="catalog-country" required><option value="">Loading…</option></select></label></div>
+        <label class="check"><input type="checkbox" name="join"> Show me to people with this plan for 15 minutes</label>
+        <button>Find ideas</button>
+      </form>
+      <section id="plan-people" class="card plan-people" aria-label="People with this plan" hidden><div id="people"></div></section>
+      <details class="card companions"><summary>Companions</summary><div id="demo-people"></div></details>
+      <section class="card"><div class="gift-feed-heading"><h2 id="offers-title">Picks for you</h2><button id="all-products" type="button" class="secondary" hidden>All products</button></div><div id="offers"></div></section>
+    </section>
+    <section id="profile" class="panel" hidden>
+      <div class="hero"><h1>Your profile</h1><p id="member-code"></p><button id="share-app" type="button" class="secondary">Share Nearby</button><span id="share-app-status" role="status" aria-live="polite"></span></div>
+      <section class="card"><div class="photo-heading"><h2>Your photos</h2><span id="photo-count"></span></div><p>Photo 1 is your profile photo. Photos 2–4 may be shared after a confirmed gift, photos 5–7 can reveal in chat, and 8–10 stay private.</p>
+        <p class="authenticity-note"><strong>Keep it genuine.</strong> Upload only current photos that honestly represent you. Fake or borrowed images undermine trust. Gifts are voluntary, and every photo reveal needs consent.</p>
+        <p class="photo-guidance">Up to 2 MB each · resized automatically</p>
+        <div id="photos" class="photo-grid profile-photo-grid" aria-live="polite"></div></section>
+      <button data-open-vibkins type="button" class="secondary profile-vibkins">My Vibkins</button>
+      <form id="chat-photo-preference" class="card"><h2>Chat photo reveals</h2>
+        <p>When both people turn this on, one photo from each profile opens every 5–7 messages as you both chat.</p>
+        <label class="check"><input type="checkbox" name="enabled"> Share photos 5–7 in chats</label><button>Save preference</button>
+      </form>
+      <details id="profile-gift-activity" class="card"><summary>My gift activity</summary><div id="profile-gift-list"></div><button id="refresh-profile-gifts" type="button" class="secondary">Refresh statuses</button></details>
+      <details id="support-section" class="card"><summary>Support conversations</summary><p>Send a message to the Nearby team and continue the conversation here.</p><button id="new-support" type="button" class="secondary">Contact support</button>
+        <form id="support-compose" hidden><label>Subject<input name="subject" maxlength="120" required></label><label>Message<textarea name="message" maxlength="4000" rows="4" required></textarea></label><p>Do not include passwords, payment details or other sensitive information.</p><button>Send message</button></form>
+        <div id="support-list" aria-live="polite"></div><button id="refresh-support" type="button" class="secondary">Refresh conversations</button></details>
+      <button id="open-change-code" class="secondary" type="button" aria-haspopup="dialog">Change access code</button>
+
+      <button id="logout" class="secondary">Sign out</button>
+    </section>
+    <section id="gifts" class="panel" hidden><div class="hero"><h1>A small gift.<br>A shared moment.</h1><p>Photos will be shared once purchase is confirmed.</p></div>
+      <form id="gift-search" class="card"><h2>Find people</h2>
+        <label>I'm looking for<select name="search"><option value="receivers">People open to receiving gifts</option><option value="givers">People open to giving gifts</option></select></label>
+        <label>Show me in gift search as<select name="role"><option value="off">Keep me hidden</option><option value="give">Open to giving gifts</option><option value="receive">Open to receiving gifts</option><option value="both">Open to both</option></select></label>
+        <p id="gift-authenticity-warning" class="gift-authenticity-warning" role="note" hidden><strong>Photo authenticity matters.</strong> If fake, borrowed, or misleading photos are confirmed, access to receiving gifts may be suspended. Use photos that honestly represent you.</p>
+        <button>Find people</button>
+        <div id="gift-people"></div>
+      </form>
+      <section id="wish-section" class="card"><h2>Your gift wish list <span id="wish-count"></span></h2><p>Choose up to five discounted gift cards from the feed.</p><button id="browse-wishes" type="button" class="secondary">Browse gift cards</button><div id="wish-list"></div></section>
+      <section class="card"><button type="button" data-jump-panel="discover">Ideas</button>
+        <div id="gift-list"></div><button id="refresh-gifts" class="secondary">Refresh</button></section></section>
+    <section id="dreams" class="panel" hidden><div class="hero"><h1>Dream diary</h1><p>Save your dreams and find shared themes.</p></div>
+      <form id="dream-form" class="card"><label>New dream<textarea name="dream" maxlength="400" rows="4" placeholder="I flew over the sea…" required></textarea></label>
+      <p id="dream-count" class="dream-count">0 / 400</p>
+      <label class="check"><input type="checkbox" name="share"> Include this dream in other people’s matches</label>
+      <p>Your dream is saved to your diary. Other people see shared themes only.</p><button>Save dream</button></form>
+      <section class="card"><h2>Your dreams</h2><button id="match-all-dreams" type="button">Match all my dreams</button><div id="dream-journal"></div></section>
+      <section class="card"><h2>Dream matches</h2><div id="dream-list">Choose one dream or match your entire diary.</div></section>
+    </section>
+  </section>
+  <dialog id="change-code-dialog" aria-labelledby="change-code-title">
+      <form id="change"><h2 id="change-code-title">Change access code</h2>
+        <label>Current code<input name="old" type="password" autocomplete="current-password" required></label>
+        <label>New code<input name="new" type="password" autocomplete="new-password" minlength="10" maxlength="64" required></label><p id="change-code-error" role="alert" hidden></p><div class="code-actions"><button type="submit">Save new code</button><button id="cancel-change-code" type="button" class="secondary">Cancel</button></div>
+      </form>
+  </dialog>
+  <dialog id="codes"><h2>Save your sign-in code</h2><p>Use this code on another device or after signing out. Save a copy somewhere private.</p>
+    <label>Sign-in code<input id="new-codes" readonly spellcheck="false"></label>
+    <div class="code-actions">
+      <button id="copy-code" type="button">Copy code</button>
+      <form method="dialog"><button type="submit">Done</button></form>
+    </div>
+    <span id="copy-code-status" role="status"></span>
+  </dialog>
+  <dialog id="vibkins"><h2>Vibkins</h2><div id="vibkins-list"></div><form method="dialog"><button class="secondary">Close</button></form></dialog>
+  <dialog id="chat"><form method="dialog" class="chat-close-form"><button class="secondary" type="submit" aria-label="Close chat" title="Close chat">&times;</button></form><div class="person chat-person"><span id="chat-avatar"></span><h2 id="chat-title"></h2></div>
+    <div class="chat-member-actions"><button id="save-vibkin" type="button" class="secondary"></button><button id="chat-block" class="secondary" type="button" hidden>Block</button></div><p id="vibkin-hint" class="gift-note" role="status"></p>
+    <p id="chat-photo-hint" class="chat-photo-hint"></p>
+    <details id="chat-gift-panel" class="chat-gift-panel" hidden><summary>Gift ideas and activity</summary><div id="chat-wishes"></div><div id="chat-gift-feed" hidden></div><div class="chat-gift-actions"><button id="chat-choose-gift" type="button">Browse gift cards</button><button id="chat-refresh-gifts" type="button" class="secondary">Refresh gift status</button></div><div id="chat-gifts"></div></details>
+    <button id="refresh-chat" type="button">Refresh messages</button>
+    <div id="messages" aria-live="polite"></div>
+    <div id="chat-typing" class="chat-typing" role="status" aria-label="Typing" hidden><span></span><span></span><span></span></div>
+    <form id="send"><label>Message<input name="message" maxlength="1000" required></label><button>Send</button></form>
+  </dialog>
+  <div id="message-toasts" aria-live="polite" aria-label="New messages"></div>
+</main>
+</body>
+</html>

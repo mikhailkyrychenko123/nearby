@@ -1,0 +1,135 @@
+@font-face {
+  font-family: Fredoka;
+  src: url("./fredoka.ttf") format("truetype");
+  font-weight: 300 700;
+  font-display: swap;
+}
+:root {
+  font-family: system-ui, sans-serif;
+  color: #31113c;
+  background: #fff1d8;
+  --ink: #31113c;
+  --cream: #fff6dc;
+  --lime: #ddfa1d;
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure { margin: 0; }
+
+.cover {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: 100svh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, #fff078 0, transparent 34%),
+    radial-gradient(ellipse at 25% 110%, #ff4d9b 0, transparent 60%),
+    linear-gradient(145deg, #ffbd25 28%, #ff8250 62%, #be67ee);
+}
+.cover::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(#93274533 1px, transparent 1.5px);
+  background-size: 8px 8px;
+  mask-image: linear-gradient(140deg, #000, transparent 28%, transparent 72%, #000);
+}
+.cover.creatures { background: linear-gradient(135deg, #ffacd1, #d399f7); }
+.intro {
+  width: min(49%, 740px);
+  padding: clamp(1.35rem, 3.6vw, 4.05rem);
+  display: grid;
+  justify-items: start;
+  gap: clamp(.81rem, 2.7vh, 1.53rem);
+}
+.brand {
+  display: inline-flex;
+  gap: .54rem;
+  align-items: center;
+  color: inherit;
+  text-decoration: none;
+  font-family: Fredoka, ui-rounded, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.665rem, 3.375vw, 2.7rem);
+}
+.brand img { width: 4.875rem; height: 4.875rem; flex-shrink: 0; border-radius: 20%; }
+.brand-wordmark { display: grid; line-height: .95; color: #ffe000; paint-order: stroke fill; -webkit-text-stroke: 3px var(--ink); text-shadow: 0 2px var(--ink); }
+.brand-wordmark span + span { color: #ff3399; }
+.slide-copy { display: grid; gap: clamp(.81rem, 2.7vh, 1.53rem); }
+h1 {
+  color: var(--cream);
+  font-family: Fredoka, ui-rounded, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.78rem, 7.425vw, 9.45rem);
+  line-height: .96;
+  letter-spacing: -.025em;
+  paint-order: stroke fill;
+  -webkit-text-stroke: clamp(2px, .42vw, 6px) var(--ink);
+  text-shadow: 0 .08em var(--ink);
+}
+.cover.creatures h1 { font-size: clamp(3.3rem, 6.3vw, 7.2rem); }
+.intro p { font-size: clamp(1.35rem, 2.025vw, 1.755rem); font-weight: 720; }
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: .81rem;
+  border: 2px solid var(--ink);
+  border-radius: 2.7rem;
+  padding: .864rem 1.35rem;
+  background: var(--lime);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: clamp(1.35rem, 2.3625vw, 1.9575rem);
+  font-family: Fredoka, ui-rounded, system-ui, sans-serif;
+  font-weight: 650;
+  box-shadow: 4px 5px var(--ink);
+}
+.action:hover { background: #efff70; }
+.hero-actions { display: flex; gap: .8rem; flex-wrap: wrap; align-items: center; }
+.install-action, .slide-nav button { border: 2px solid var(--ink); border-radius: 2rem; background: var(--cream); color: var(--ink); font: 650 1.1rem Fredoka, system-ui; text-decoration: none; padding: .65rem .9rem; }
+.install-action:hover, .slide-nav button:hover { background: #fff; }
+.slide-nav:not([hidden]) { display: flex; align-items: center; gap: .75rem; }
+.slide-nav button { cursor: pointer; min-width: 44px; min-height: 44px; }
+.cover figure.creature-art img { object-position: 72% 65%; }
+.action:focus-visible, .brand:focus-visible { outline: 3px solid var(--cream); outline-offset: 5px; }
+.intro .android { font-size: 1.215rem; line-height: 1.4; }
+.android svg { width: 1.665rem; height: 1.665rem; margin-right: .36rem; vertical-align: -.36rem; color: #284c22; }
+.cover figure { position: absolute; inset: 0 0 0 auto; width: 59%; z-index: -1; }
+.cover figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 39%;
+  mask-image: linear-gradient(to right, transparent, #000 17%);
+}
+
+.guide { padding: clamp(2rem, 6vw, 5rem) max(1rem, calc((100vw - 1150px) / 2)); }
+.guide h2 { margin-bottom: 1.6rem; text-align: center; font-size: clamp(2.15rem, 5vw, 3.5rem); letter-spacing: -.04em; }
+.guide h2, .guide h3 { font-family: Fredoka, ui-rounded, system-ui, sans-serif; font-weight: 650; }
+.steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25rem; }
+.step { overflow: hidden; border: 2px solid var(--ink); border-radius: 1.5rem; box-shadow: 4px 5px var(--ink); }
+.step.plan { background: #ffde9c; }
+.step.dream { background: #e5cdff; }
+.step.gift { background: #ffc3da; }
+.step img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-bottom: 2px solid var(--ink); }
+.step div { padding: 1rem 1.1rem 1.2rem; }
+.step h3 { margin-bottom: .45rem; font-size: 1.2rem; }
+.step p { line-height: 1.48; }
+
+@media (max-width: 760px) {
+  .cover { min-height: 100svh; align-content: start; }
+  .intro { width: 100%; padding: 1.17rem 1.17rem 0; gap: .81rem; }
+  h1, .cover.creatures h1 { font-size: clamp(2.97rem, 11.25vw, 4.86rem); }
+  .brand { font-size: 1.485rem; }
+  .brand img { width: 3.25rem; height: 3.25rem; }
+  .intro p { font-size: 1.125rem; }
+  .intro .android { font-size: .99rem; }
+  .action { min-height: 3rem; justify-content: center; padding: .54rem .765rem; font-size: clamp(1.035rem, 4.5vw, 1.485rem); }
+  .cover figure { position: relative; width: 100%; margin-top: .7rem; }
+  .cover figure img { height: 55svh; min-height: 290px; object-position: 50% 29%; mask-image: linear-gradient(to bottom, transparent, #000 13%); }
+  .steps { grid-template-columns: 1fr; max-width: 480px; margin: auto; }
+}
